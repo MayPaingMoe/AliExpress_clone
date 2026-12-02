@@ -13,16 +13,14 @@
       <!-- Main and search bar -->
       <!-- header -->
 
-       <div id="header">
+      <div id="header" class="h-25"></div>
+      <script src="./js/header.js"></script>
 
-       </div>
-       <script src="./js/header.js"></script>
-
-      <div class="bg-white mt-5">
+      <div class="bg-white">
         <!-- nav bar -->
-        <nav class="bg-white border-b border-gray-200">
+        <nav class="bg-white border-b border-gray-200 relative">
           <div
-            class="container mx-auto px-4 flex items-center justify-between text-sm font-medium h-12"
+            class="container mx-auto px-4 flex items-center justify-between text-xs md:text-sm font-medium min-h-12 py-2 gap-3"
           >
             <!-- 1. All Categories -->
             <div
@@ -145,7 +143,7 @@
         </nav>
 
         <!-- promo bar -->
-        <div class="bg-[#fd384f] w-full">
+        <div class="bg-[#fd384f] w-full mt-20">
           <div class="container mx-auto py-10">
             <div>
               <p class="text-white text-xl font-bold font-serif">
@@ -211,7 +209,7 @@
                 </div>
               </div>
             </div>
-            <div class="flex justify-end absolute top-30 right-40">
+            <div class="flex justify-end absolute top-49 right-40">
               <img src="/img/img18.avif" alt="11.11" class="w-150 py-9" />
             </div>
           </div>
@@ -883,8 +881,6 @@
                 </div>
               </div>
 
-
-
               <div class="flex gap-x-0.5">
                 <div>
                   <img src="/img/choice.avif" alt="" class="mt-2" />
@@ -947,8 +943,6 @@
 
             <!-- card 4 -->
             <div class="group relative hover:border border-gray-300 p-3">
-
-
               <div class="relative group">
                 <img src="/img/sewing.avif" alt="" />
 
@@ -2444,7 +2438,7 @@
 
       <!-- footer -->
       <div class="mt-5 container mx-auto">
-      <!--   <div class="text-center">
+        <!--   <div class="text-center">
           <span class="text-3xl font-semibold">More to love</span>
         </div> -->
         <div class="font-bold mt-3">
@@ -2875,86 +2869,46 @@
         </div>
       </div>
 
-      <!-- footer copywrite -->
-      <div class="bg-black mt-5 text-white py-4">
-        <div
-          class="container mx-auto text-md flex flex-wrap items-center gap-x-2 gap-y-3"
-        >
-          <span><a href="">Intellectual Property Protection</a></span> -
-          <span><a href="">Privacy Policy</a></span> -
-          <span><a href="">Sitemap</a></span> -
-          <span><a href="">Terms of Use</a></span> -
-          <span><a href="">Information for EU consumers</a></span> -
-          <span class="font-bold">
-            <a href="">Legal Information / Imprint</a>
-          </span>
-          -
-          <span
-            ><a href=""
-              >Transaction Services Agreement for non-EU/UK Consumers</a
-            ></span
-          >
-          - <span><a href="">User Information Legal Enquiry Guide</a></span> -
-
-          <span>© 2010-2025 AliExpress.com. All rights reserved.</span>
-
-          <span>
-            <img src="/img/chineselogo.avif" alt="" class="w-5 inline" />
-          </span>
-
-          <span>
-            <a href="">增值电信业务经营许可证 浙B2-20120091-8</a>
-          </span>
-
-          <span>
-            <a href="">
-              <img src="/img/chineselogo2.avif" alt="" class="w-5 inline" />
-            </a>
-          </span>
-
-          <span><a href="">浙公网安备33010802014622号</a></span>
-
-          <span><a href="">浙ICP备2024067534号-11</a></span>
-        </div>
-      </div>
-      
+      <div id="copyWrite"></div>
+      <script src="./js/copyWrite.js"></script>
     </div>
 
-    <!--  </div>
-    </div> -->
+  
 
     <!-- Flowbite JS -->
-    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"
+    >
+  
 
-    <script>
-      function toggleText() {
-        const content = document.getElementById("read_more");
-        const content_two = document.getElementById("read_more_two");
 
-        console.log("herre", content_two.innerHTML);
+            function toggleText() {
+              const content = document.getElementById("read_more");
+              const content_two = document.getElementById("read_more_two");
 
-        const arrow = document.getElementById("arrow");
+              console.log("herre", content_two.innerHTML);
 
-        /* second */
-        if (content_two.classList.contains("overflow-hidden")) {
-          content_two.classList.replace("overflow-hidden", "overflow-visiable");
-        } else {
-          content_two.classList.replace("overflow-visiable", "overflow-hidden");
-        }
+              const arrow = document.getElementById("arrow");
 
-        /* first */
+              /* second */
+              if (content_two.classList.contains("overflow-hidden")) {
+                content_two.classList.replace("overflow-hidden", "overflow-visiable");
+              } else {
+                content_two.classList.replace("overflow-visiable", "overflow-hidden");
+              }
 
-        if (content.classList.contains("max-h-28")) {
-          content.classList.replace("max-h-28", "max-h-[2000px]");
+              /* first */
 
-          arrow.style.transform = "rotate(180deg)";
-        } else {
-          content.classList.replace("max-h-[2000px]", "max-h-28");
+              if (content.classList.contains("max-h-28")) {
+                content.classList.replace("max-h-28", "max-h-[2000px]");
 
-          arrow.style.transform = "rotate(0deg)";
-        }
-      }
+                arrow.style.transform = "rotate(180deg)";
+              } else {
+                content.classList.replace("max-h-[2000px]", "max-h-28");
 
+                arrow.style.transform = "rotate(0deg)";
+              }
+            }
     </script>
   </body>
 </html>

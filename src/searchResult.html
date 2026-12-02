@@ -1,0 +1,479 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+  </head>
+  <body>
+    <!-- header -->
+    <div id="header" class="h-20"></div>
+    <script src="./js/header.js"></script>
+
+    <div class="bg-red-600 mt-5 grid grid-cols-7">
+      <div class="bg-green-600">
+        <!-- part 1 -->
+
+        <div class="mb-2">
+          <div class="flex justify-between items-center">
+            <span>Deals & discounts</span>
+
+            <button type="button" onclick="downUp(this)" class="cursor-pointer">
+              <svg
+                id="down"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                class="transition-transform duration-300"
+              >
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path
+                  fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div data-dropdown class="hidden mt-3 space-y-2">
+            <div>
+              <input type="checkbox" id="sale" />
+              <label for="sale">11.11 Sale</label>
+            </div>
+
+            <div>
+              <input type="checkbox" id="shipping" />
+              <label for="shipping">Free shipping</label>
+            </div>
+          </div>
+        </div>
+        <hr />
+
+        <!-- part 2 -->
+
+        <div class="mb-2">
+          <div class="flex justify-between items-center">
+            <span>Quality & trust</span>
+
+            <button type="button" onclick="downUp(this)" class="cursor-pointer">
+              <svg
+                id="down"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                class="transition-transform duration-300"
+              >
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path
+                  fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div data-dropdown class="hidden mt-3 space-y-2">
+            <div>
+              <input type="checkbox" id="4star" />
+              <label for="4star"
+                ><img
+                  src="/assets/addToCart/4star.avif"
+                  alt=""
+                  class="inline"
+                />& up</label
+              >
+            </div>
+          </div>
+        </div>
+        <hr />
+
+        <!-- part 3 -->
+
+        <div class="mb-2">
+          <div class="flex justify-between items-center">
+            <span>Standard Size</span>
+
+            <button type="button" onclick="downUp(this)" class="cursor-pointer">
+              <svg
+                id="down"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                class="transition-transform duration-300"
+              >
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path
+                  fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div data-dropdown class="hidden mt-3 space-y-2">
+            <div>
+              <input type="radio" id="all" />
+              <label for="all">all</label>
+            </div>
+            <!-- 2 -->
+            <div>
+              <input type="radio" id="40" />
+              <label for="40">40</label>
+            </div>
+            <!-- 3 -->
+            <div>
+              <input type="radio" id="39" />
+              <label for="39">39</label>
+            </div>
+            <!-- 4 -->
+            <div>
+              <input type="radio" id="41" />
+              <label for="41">41</label>
+            </div>
+            <!-- 5 -->
+            <div>
+              <input type="radio" id="42" />
+              <label for="42">42</label>
+            </div>
+            <!-- 6 -->
+            <div>
+              <input type="radio" id="43" />
+              <label for="43">43</label>
+            </div>
+            <!-- 7 -->
+            <div>
+              <input type="radio" id="44" />
+              <label for="44">44</label>
+            </div>
+            <!-- 8 -->
+            <div>
+              <input type="radio" id="45" />
+              <label for="45">45</label>
+            </div>
+            <!-- 9 -->
+            <div>
+              <input type="radio" id="36" />
+              <label for="36">36</label>
+            </div>
+            <!-- 10 -->
+            <div>
+              <input type="radio" id="38" />
+              <label for="38">38</label>
+            </div>
+            <!-- 11 -->
+            <div>
+              <input type="radio" id="37  " />
+              <label for="37  ">37 </label>
+            </div>
+            <!-- 12 -->
+            <div>
+              <input type="radio" id="46" />
+              <label for="46">46</label>
+            </div>
+            <!-- 13 -->
+            <div>
+              <input type="radio" id="47" />
+              <label for="47">47</label>
+            </div>
+            <!-- 14 -->
+            <div>
+              <input type="radio" id="48" />
+              <label for="48">48</label>
+            </div>
+            <!-- 15 -->
+            <div>
+              <input type="radio" id="35" />
+              <label for="35">35</label>
+            </div>
+            <!-- 16 -->
+            <div>
+              <input type="radio" id="34" />
+              <label for="34">34</label>
+            </div>
+          </div>
+        </div>
+        <hr />
+
+        <!-- part 4 -->
+
+        <div class="mb-2">
+          <div class="flex justify-between items-center">
+            <span>Upper Material</span>
+
+            <button type="button" onclick="downUp(this)" class="cursor-pointer">
+              <svg
+                id="down"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                class="transition-transform duration-300"
+              >
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path
+                  fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div data-dropdown class="hidden mt-3 space-y-2">
+            <!-- 1 -->
+            <div>
+              <input type="radio" id="all" />
+              <label for="all">all</label>
+            </div>
+            <!-- 2 -->
+            <div>
+              <input type="radio" id="Air Mesh" />
+              <label for="Air Mesh">Air Mesh</label>
+            </div>
+            <!-- 3 -->
+            <div>
+              <input type="radio" id="EVA" />
+              <label for="EVA">EVA</label>
+            </div>
+            <!-- 4 -->
+            <div>
+              <input type="radio" id="Artificial Leather" />
+              <label for="Artificial Leather">Artificial Leather</label>
+            </div>
+            <!-- 5 -->
+            <div>
+              <input type="radio" id="Fabric" />
+              <label for="Fabric">Fabric</label>
+            </div>
+            <!-- 6 -->
+            <div>
+              <input type="radio" id="Leather" />
+              <label for="Leather">Leather</label>
+            </div>
+            <!-- 7 -->
+            <div>
+              <input type="radio" id="Plastic" />
+              <label for="Plastic">Plastic</label>
+            </div>
+            <!-- 8 -->
+            <div>
+              <input type="radio" id="Cotton" />
+              <label for="Cotton">Cotton</label>
+            </div>
+            <!-- 9 -->
+            <div>
+              <input type="radio" id="Faux Suede" />
+              <label for="Faux Suede">Faux Suede</label>
+            </div>
+            <!-- 10 -->
+            <div>
+              <input type="radio" id="PU" />
+              <label for="PU">PU</label>
+            </div>
+            <!-- 11 -->
+            <div>
+              <input type="radio" id="Canvas  " />
+              <label for="Canvas  ">Canvas </label>
+            </div>
+            <!-- 12 -->
+            <div>
+              <input type="radio" id="Mesh" />
+              <label for="Mesh">Mesh</label>
+            </div>
+            <!-- 13 -->
+            <div>
+              <input type="radio" id="Split Leather" />
+              <label for="Split Leather">Split Leather</label>
+            </div>
+          </div>
+        </div>
+        <hr />
+
+        <!-- part 5 -->
+
+        <div class="mb-2">
+          <div class="flex justify-between items-center">
+            <span>Location</span>
+
+            <button type="button" onclick="downUp(this)" class="cursor-pointer">
+              <svg
+                id="down"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                class="transition-transform duration-300"
+              >
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path
+                  fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div data-dropdown class="hidden mt-3 space-y-2">
+            <!-- 1 -->
+            <div>
+              <input type="radio" id="all" />
+              <label for="all">all</label>
+            </div>
+            <!-- 2 -->
+            <div>
+              <input type="radio" id="Outdoor" />
+              <label for="Outdoor">Outdoor</label>
+            </div>
+            <!-- 3 -->
+            <div>
+              <input type="radio" id="Gym" />
+              <label for="Gym">Gym</label>
+            </div>
+            <!-- 4 -->
+            <div>
+              <input type="radio" id="Beach" />
+              <label for="Beach">Beach</label>
+            </div>
+            <!-- 5 -->
+            <div>
+              <input type="radio" id="Home" />
+              <label for="Home">Home</label>
+            </div>
+            <!-- 6 -->
+            <div>
+              <input type="radio" id="Street" />
+              <label for="Street">Street</label>
+            </div>
+            <!-- 7 -->
+            <div>
+              <input type="radio" id="Garden" />
+              <label for="Garden">Garden</label>
+            </div>
+            <!-- 8 -->
+            <div>
+              <input type="radio" id="Bathroom" />
+              <label for="Bathroom">Bathroom</label>
+            </div>
+            <!-- 9 -->
+            <div>
+              <input type="radio" id="Sea" />
+              <label for="Sea">Sea</label>
+            </div>
+            <!-- 10 -->
+            <div>
+              <input type="radio" id="Bedroom" />
+              <label for="Bedroom">Bedroom</label>
+            </div>
+          </div>
+        </div>
+        <hr />
+
+        <!-- part 6 -->
+        <div class="mb-2">
+          <div class="flex justify-between items-center">
+            <span>Main color</span>
+
+            <button type="button" onclick="downUp(this)" class="cursor-pointer">
+              <svg
+                id="down"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                class="transition-transform duration-300"
+              >
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path
+                  fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div data-dropdown class="hidden mt-3 space-y-2">
+            <!-- 1 -->
+            <div>
+              <input type="radio" id="all" />
+              <label for="all">all</label>
+            </div>
+            <!-- 2 -->
+            <div>
+              <input type="radio" id="Outdoor" />
+              <label for="Outdoor">Outdoor</label>
+            </div>
+            <!-- 3 -->
+            <div>
+              <input type="radio" id="Gym" />
+              <label for="Gym">Gym</label>
+            </div>
+            <!-- 4 -->
+            <div>
+              <input type="radio" id="Beach" />
+              <label for="Beach">Beach</label>
+            </div>
+            <!-- 5 -->
+            <div>
+              <input type="radio" id="Home" />
+              <label for="Home">Home</label>
+            </div>
+            <!-- 6 -->
+            <div>
+              <input type="radio" id="Street" />
+              <label for="Street">Street</label>
+            </div>
+            <!-- 7 -->
+            <div>
+              <input type="radio" id="Garden" />
+              <label for="Garden">Garden</label>
+            </div>
+            <!-- 8 -->
+            <div>
+              <input type="radio" id="Bathroom" />
+              <label for="Bathroom">Bathroom</label>
+            </div>
+            <!-- 9 -->
+            <div>
+              <input type="radio" id="Sea" />
+              <label for="Sea">Sea</label>
+            </div>
+            <!-- 10 -->
+            <div>
+              <input type="radio" id="Bedroom" />
+              <label for="Bedroom">Bedroom</label>
+            </div>
+          </div>
+        </div>
+        <hr />
+
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+        <div>14</div>
+        <div>15</div>
+        <div>16</div>
+        <div>17</div>
+        <div>18</div>
+        <div>19</div>
+      </div>
+      <div class="col-span-6 bg-blue-700">2</div>
+    </div>
+
+    <script>
+      function downUp(button) {
+        const parent = button.parentElement.parentElement;
+        const content = parent.querySelector("[data-dropdown]");
+
+        content.classList.toggle("hidden");
+        button.querySelector("svg").classList.toggle("rotate-180");
+      }
+    </script>
+  </body>
+</html>

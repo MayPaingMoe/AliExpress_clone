@@ -28,7 +28,6 @@
     --color-orange-800: oklch(47% 0.157 37.304);
     --color-orange-900: oklch(40.8% 0.123 38.172);
     --color-orange-950: oklch(26.6% 0.079 36.259);
-    --color-amber-500: oklch(76.9% 0.188 70.08);
     --color-yellow-50: oklch(98.7% 0.026 102.212);
     --color-yellow-100: oklch(97.3% 0.071 103.193);
     --color-yellow-200: oklch(94.5% 0.129 101.54);
@@ -786,6 +785,9 @@
   .static {
     position: static;
   }
+  .sticky {
+    position: sticky;
+  }
   .inset-0 {
     inset: 0px;
   }
@@ -801,14 +803,17 @@
   .top-1\/2 {
     top: calc(1 / 2 * 100%);
   }
+  .top-5 {
+    top: calc(var(--spacing) * 5);
+  }
   .top-10 {
     top: calc(var(--spacing) * 10);
   }
-  .top-30 {
-    top: calc(var(--spacing) * 30);
-  }
   .top-43 {
     top: calc(var(--spacing) * 43);
+  }
+  .top-49 {
+    top: calc(var(--spacing) * 49);
   }
   .top-56 {
     top: calc(var(--spacing) * 56);
@@ -872,6 +877,9 @@
   }
   .col-span-2 {
     grid-column: span 2 / span 2;
+  }
+  .col-span-6 {
+    grid-column: span 6 / span 6;
   }
   .container {
     width: 100%;
@@ -1186,6 +1194,9 @@
   .mb-3 {
     margin-bottom: calc(var(--spacing) * 3);
   }
+  .mb-4 {
+    margin-bottom: calc(var(--spacing) * 4);
+  }
   .mb-5 {
     margin-bottom: calc(var(--spacing) * 5);
   }
@@ -1344,8 +1355,14 @@
   .h-20 {
     height: calc(var(--spacing) * 20);
   }
+  .h-25 {
+    height: calc(var(--spacing) * 25);
+  }
   .h-30 {
     height: calc(var(--spacing) * 30);
+  }
+  .h-33 {
+    height: calc(var(--spacing) * 33);
   }
   .h-40 {
     height: calc(var(--spacing) * 40);
@@ -1385,6 +1402,9 @@
   }
   .max-h-full {
     max-height: 100%;
+  }
+  .min-h-12 {
+    min-height: calc(var(--spacing) * 12);
   }
   .min-h-40 {
     min-height: calc(var(--spacing) * 40);
@@ -1759,6 +1779,12 @@
   .gap-y-3 {
     row-gap: calc(var(--spacing) * 3);
   }
+  .self-center {
+    align-self: center;
+  }
+  .self-start {
+    align-self: flex-start;
+  }
   .truncate {
     overflow: hidden;
     text-overflow: ellipsis;
@@ -1786,6 +1812,12 @@
   }
   .rounded-2xl {
     border-radius: var(--radius-2xl);
+  }
+  .rounded-\[20px\] {
+    border-radius: 20px;
+  }
+  .rounded-\[200px\] {
+    border-radius: 200px;
   }
   .rounded-base {
     border-radius: var(--radius-base);
@@ -1981,9 +2013,6 @@
   .bg-\[\#fd384f\] {
     background-color: #fd384f;
   }
-  .bg-amber-500 {
-    background-color: var(--color-amber-500);
-  }
   .bg-black {
     background-color: var(--color-black);
   }
@@ -2017,14 +2046,14 @@
   .bg-gray-200 {
     background-color: var(--color-gray-200);
   }
-  .bg-gray-600 {
-    background-color: var(--color-gray-600);
-  }
   .bg-gray-900\/50 {
     background-color: color-mix(in srgb, oklch(21% 0.034 264.665) 50%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
       background-color: color-mix(in oklab, var(--color-gray-900) 50%, transparent);
     }
+  }
+  .bg-green-600 {
+    background-color: var(--color-green-600);
   }
   .bg-neutral-primary {
     background-color: var(--color-neutral-primary);
@@ -2044,6 +2073,12 @@
   .bg-red-400 {
     background-color: var(--color-red-400);
   }
+  .bg-red-500 {
+    background-color: var(--color-red-500);
+  }
+  .bg-red-600 {
+    background-color: var(--color-red-600);
+  }
   .bg-transparent {
     background-color: transparent;
   }
@@ -2055,9 +2090,6 @@
     @supports (color: color-mix(in lab, red, red)) {
       background-color: color-mix(in oklab, var(--color-white) 50%, transparent);
     }
-  }
-  .bg-yellow-500 {
-    background-color: var(--color-yellow-500);
   }
   .dark .selectedCell {
     background-color: var(--color-neutral-secondary-medium);
@@ -2238,8 +2270,8 @@
   .pl-4 {
     padding-left: calc(var(--spacing) * 4);
   }
-  .pl-67 {
-    padding-left: calc(var(--spacing) * 67);
+  .pl-40 {
+    padding-left: calc(var(--spacing) * 40);
   }
   .datatable-wrapper .datatable-table .datatable-empty {
     text-align: center;
@@ -2682,6 +2714,12 @@
     }
     .lg\:inline {
       display: inline;
+    }
+    .lg\:h-20 {
+      height: calc(var(--spacing) * 20);
+    }
+    .lg\:py-0 {
+      padding-block: 0px;
     }
   }
   @media (width >= 80rem) {
