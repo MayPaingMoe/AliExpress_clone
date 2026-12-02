@@ -5,14 +5,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link href="./output.css" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body { max-width: 100%; overflow-x: hidden; }
+      img { max-width: 100%; }
+
+      @media (max-width: 1023px) {
+        #header { height: 76px; }
+        header .fixed > .container { min-height: 76px; align-content: center; }
+      }
+      @media (max-width: 639px) {
+        #header { height: 112px; }
+        header .fixed > .container {
+          min-height: 112px;
+          padding-top: 8px;
+          padding-bottom: 8px;
+          gap: 8px;
+        }
+        header .fixed > .container > a { order: 1; }
+        header .fixed > .container > div:nth-of-type(1) {
+          order: 3;
+          width: 100%;
+          max-width: none;
+          flex-basis: 100%;
+        }
+        header .fixed > .container > div:nth-of-type(3) {
+          order: 2;
+          margin-left: auto;
+        }
+      }
+    </style>
   </head>
   <body>
     <!-- header -->
     <div id="header" class="h-20"></div>
     <script src="./js/header.js"></script>
 
-    <div class="bg-red-600 mt-5 grid grid-cols-7">
-      <div class="bg-green-600">
+    <main class="bg-white mt-5 px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-4 lg:grid-cols-7">
+        <aside class="search-filters rounded-lg bg-gray-50 p-4 md:grid md:grid-cols-2 md:gap-x-6 lg:block">
         <!-- part 1 -->
 
         <div class="mb-2">
@@ -462,9 +493,12 @@
         <div>17</div>
         <div>18</div>
         <div>19</div>
+        </aside>
+        <section class="min-w-0 rounded-lg bg-blue-50 p-4 lg:col-span-6">
+          2
+        </section>
       </div>
-      <div class="col-span-6 bg-blue-700">2</div>
-    </div>
+    </main>
 
     <script>
       function downUp(button) {

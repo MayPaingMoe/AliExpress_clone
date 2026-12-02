@@ -7,6 +7,137 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link href="./output.css" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body { max-width: 100%; overflow-x: hidden; }
+      img { max-width: 100%; }
+
+      @media (max-width: 1023px) {
+        #header { height: 76px; }
+        header .fixed > .container {
+          min-height: 76px;
+          align-content: center;
+        }
+      }
+      @media (max-width: 639px) {
+        #header { height: 112px; }
+        header .fixed > .container {
+          min-height: 112px;
+          padding-top: 8px;
+          padding-bottom: 8px;
+          gap: 8px;
+        }
+        header .fixed > .container > div:nth-of-type(1) {
+          order: 3;
+          width: 100%;
+          max-width: none;
+          flex-basis: 100%;
+        }
+        header .fixed > .container > div:nth-of-type(3) {
+          order: 2;
+          margin-left: auto;
+        }
+      }
+
+      .promo-section { margin-top: 20px; }
+      .promo-inner { padding-left: 16px; padding-right: 16px; }
+      .promo-row { display: flex; }
+      .promo-coupon { flex: 0 0 360px; }
+      .promo-art { position: absolute; right: 40px; top: 196px; }
+      @media (max-width: 1023px) {
+        .promo-section { margin-top: 0; }
+        .promo-row { flex-direction: column; }
+        .promo-coupon { flex: none; width: 100%; }
+        .promo-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .promo-art { display: none; }
+      }
+      @media (max-width: 639px) {
+        nav .container { gap: 8px; }
+        nav .container > div:last-child > a:nth-child(2) {
+          display: none;
+        }
+      }
+      @media (max-width: 639px) {
+        .promo-cards { grid-template-columns: 1fr; }
+        .promo-cards > div { grid-template-columns: 42% 58%; }
+      }
+
+      #controls-carousel .overflow-hidden { height: auto; min-height: 384px; }
+      #controls-carousel [data-carousel-item] > div {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      @media (max-width: 767px) {
+        #controls-carousel [data-carousel-item] > div {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        #controls-carousel [data-carousel-item] img { height: 180px; }
+      }
+      @media (max-width: 419px) {
+        #controls-carousel [data-carousel-item] > div {
+          grid-template-columns: 1fr;
+        }
+        #controls-carousel .overflow-hidden { min-height: 720px; }
+      }
+
+      .super-buyer-panel { height: 680px; }
+      .super-buyer-content { top: 40px; left: 80px; right: 80px; }
+      .super-buyer-stats { width: 520px; max-width: 100%; }
+      .super-buyer-hubs { height: 360px; }
+      @media (max-width: 1023px) {
+        .super-buyer-panel {
+          height: auto;
+          min-height: 760px;
+          background-position: center;
+          background-size: cover;
+        }
+        .super-buyer-content {
+          position: relative;
+          inset: auto;
+          padding: 32px 24px;
+        }
+        .super-buyer-top { grid-template-columns: 1fr; row-gap: 24px; }
+        .super-buyer-stats { width: 100%; margin-left: 0; }
+        .super-buyer-hubs {
+          height: auto;
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+      }
+      @media (max-width: 639px) {
+        .super-buyer-panel { min-height: 1050px; }
+        .super-buyer-content { padding: 24px 16px; }
+        .super-buyer-benefits { flex-wrap: wrap; }
+        .super-buyer-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .super-buyer-hubs > div { padding-bottom: 16px; }
+        .super-buyer-hubs [class*="grid-cols-3"] {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      .product-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+      @media (max-width: 1279px) {
+        .product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      }
+      @media (max-width: 767px) {
+        .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media (max-width: 419px) {
+        .product-grid { grid-template-columns: 1fr; }
+      }
+
+      .footer-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      .footer-bottom-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      @media (max-width: 767px) {
+        .footer-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 24px 16px;
+        }
+        .footer-bottom-grid { grid-template-columns: 1fr; gap: 24px; }
+      }
+      @media (max-width: 419px) {
+        .footer-grid { grid-template-columns: 1fr; }
+      }
+    </style>
   </head>
   <body>
     <div class="w-full bg-white">
@@ -143,8 +274,8 @@
         </nav>
 
         <!-- promo bar -->
-        <div class="bg-[#fd384f] w-full mt-20">
-          <div class="container mx-auto py-10">
+        <div class="promo-section bg-[#fd384f] w-full">
+          <div class="promo-inner container mx-auto py-10">
             <div>
               <p class="text-white text-xl font-bold font-serif">
                 Sale Ends:Nov 19, 14:29 (GMT+6.5)
@@ -153,8 +284,8 @@
             <div class="">
               <img src="/img/promo.gif" alt="promo" srcset="" class="w-250" />
             </div>
-            <div class="flex gap-3">
-              <div class="bg-[#FFDBDB] w-90">
+            <div class="promo-row flex gap-3">
+              <div class="promo-coupon bg-[#FFDBDB] w-90">
                 <div
                   class="flex flex-col items-center justify-center text-center py-10"
                 >
@@ -176,7 +307,7 @@
                   </div>
                 </div>
               </div>
-              <div class="w-full grid grid-cols-4 gap-3">
+              <div class="promo-cards w-full grid grid-cols-4 gap-3">
                 <div class="bg-[#CAE1FF] grid grid-cols-2">
                   <div class="bg-black">
                     <img src="/img/img21.avif" alt="bag" />
@@ -209,7 +340,7 @@
                 </div>
               </div>
             </div>
-            <div class="flex justify-end absolute top-49 right-40">
+            <div class="promo-art flex justify-end absolute">
               <img src="/img/img18.avif" alt="11.11" class="w-150 py-9" />
             </div>
           </div>
@@ -504,11 +635,11 @@
         <div class="container mx-auto px-4 bg-white">
           <div class="cursor-pointer">
             <div
-              class="relative container mx-auto bg-cover bg-center bg-no-repeat h-170"
+              class="super-buyer-panel relative container mx-auto bg-cover bg-center bg-no-repeat h-170"
               style="background-image: url(&quot;/img/img20.avif&quot;)"
             >
-              <div class="top-10 left-20 right-20 absolute">
-                <div class="grid grid-cols-2">
+              <div class="super-buyer-content top-10 left-20 right-20 absolute">
+                <div class="super-buyer-top grid grid-cols-2">
                   <div class="container mx-5">
                     <div class="py-5 w-60">
                       <img
@@ -517,7 +648,7 @@
                         class="w-60"
                       />
                     </div>
-                    <div class="flex space-x-2 py-1">
+                    <div class="super-buyer-benefits flex space-x-2 py-1">
                       <div class="flex space-x-1">
                         <img src="/img/tag.avif" alt="tag" class="w-5" />
                         <div class="text-white">
@@ -560,7 +691,7 @@
 
                   <!-- 5M+ -->
                   <div class="">
-                    <div class="w-130 ml-auto grid grid-cols-2 space-y-5">
+                    <div class="super-buyer-stats w-130 ml-auto grid grid-cols-2 space-y-5">
                       <div>
                         <div class="border-l-7 border-white px-2">
                           <div class="flex flex-col">
@@ -615,7 +746,7 @@
 
                 <!-- bulk Saver Hub -->
 
-                <div class="h-90 w-full mt-10 grid grid-cols-2 gap-x-7">
+                <div class="super-buyer-hubs h-90 w-full mt-10 grid grid-cols-2 gap-x-7">
                   <div class="bg-white">
                     <div class="text-2xl text-center py-2 font-bold">
                       Bulk Saver Hub
@@ -720,7 +851,7 @@
             <span>More to Love</span>
           </div>
 
-          <div class="grid grid-cols-6 gap-x-3 mt-2 bg-white">
+          <div class="product-grid grid grid-cols-6 gap-x-3 gap-y-4 mt-2 bg-white">
             <!-- card 1 -->
             <div
               class="group relative hover:border border-gray-300 p-3 hover:cursor-pointer"
@@ -2708,7 +2839,7 @@
         </div>
 
         <!-- grid bar -->
-        <div class="grid grid-cols-5 mt-10">
+        <div class="footer-grid grid grid-cols-5 mt-10">
           <div class="">
             <h3 class="font-bold text-xl mb-2">Customer service</h3>
             <ul class="font-light space-y-2">
@@ -2785,7 +2916,7 @@
         </div>
 
         <!-- Help bar -->
-        <div class="grid grid-cols-2 mt-10 gap-x-15">
+        <div class="footer-bottom-grid grid grid-cols-2 mt-10 gap-x-15">
           <div class="">
             <div class="mb-5">
               <h4 class="font-bold mt-4">Help</h4>
