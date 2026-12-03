@@ -1,69 +1,98 @@
 <!doctype html>
 <html>
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="./output.css" rel="stylesheet" />
-    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
-    <style>
-      *, *::before, *::after { box-sizing: border-box; }
-      html, body { max-width: 100%; overflow-x: hidden; }
-      img { max-width: 100%; }
 
-      @media (max-width: 1023px) {
-        #header { height: 76px; }
-        header .fixed > .container { min-height: 76px; align-content: center; }
-      }
-      @media (max-width: 639px) {
-        #header { height: 112px; }
-        header .fixed > .container {
-          min-height: 112px;
-          padding-top: 8px;
-          padding-bottom: 8px;
-          gap: 8px;
-        }
-        header .fixed > .container > a { order: 1; }
-        header .fixed > .container > div:nth-of-type(1) {
-          order: 3;
-          width: 100%;
-          max-width: none;
-          flex-basis: 100%;
-        }
-        header .fixed > .container > div:nth-of-type(3) {
-          order: 2;
-          margin-left: auto;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <!-- header -->
-    <div id="header" class="h-20"></div>
-    <script src="./js/header.js"></script>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="./output.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
 
-    <main class="bg-white mt-5 px-4 sm:px-6 lg:px-8">
-      <div class="mx-auto grid  grid-cols-1 gap-4 lg:grid-cols-7">
-        <aside class="search-filters rounded-lg bg-gray-50 p-4 md:grid md:grid-cols-2 md:gap-x-6 lg:block">
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    @media (min-width: 1024px) {
+      .search-filters {
+        max-height: calc(100vh - 7rem);
+        overflow-y: auto;
+        align-self: start;
+      }
+    }
+
+    @media (max-width: 1023px) {
+      #header {
+        height: 76px;
+      }
+
+      header .fixed>.container {
+        min-height: 76px;
+        align-content: center;
+      }
+    }
+
+    @media (max-width: 639px) {
+      #header {
+        height: 112px;
+      }
+
+      header .fixed>.container {
+        min-height: 112px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        gap: 8px;
+      }
+
+      header .fixed>.container>a {
+        order: 1;
+      }
+
+      header .fixed>.container>div:nth-of-type(1) {
+        order: 3;
+        width: 100%;
+        max-width: none;
+        flex-basis: 100%;
+      }
+
+      header .fixed>.container>div:nth-of-type(3) {
+        order: 2;
+        margin-left: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- header -->
+  <div id="header" class="h-20"></div>
+  <script src="./js/header.js"></script>
+
+  <main class="bg-white mt-5 px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto grid  grid-cols-1 gap-4 lg:grid-cols-7">
+
+      <aside class="search-filters rounded-lg bg-gray-50 p-4 md:grid md:grid-cols-2 md:gap-x-6 lg:block ">
         <!-- part 1 -->
-
         <div class="mb-2">
           <div class="flex justify-between items-center">
             <span>Deals & discounts</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -89,19 +118,11 @@
             <span>Quality & trust</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -109,13 +130,7 @@
           <div data-dropdown class="hidden mt-3 space-y-2">
             <div>
               <input type="checkbox" id="4star" />
-              <label for="4star"
-                ><img
-                  src="/assets/addToCart/4star.avif"
-                  alt=""
-                  class="inline"
-                />& up</label
-              >
+              <label for="4star"><img src="/assets/addToCart/4star.avif" alt="" class="inline" />& up</label>
             </div>
           </div>
         </div>
@@ -128,19 +143,11 @@
             <span>Standard Size</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -236,19 +243,11 @@
             <span>Upper Material</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -330,19 +329,11 @@
             <span>Location</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -408,19 +399,11 @@
             <span>Main color</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -480,25 +463,17 @@
         </div>
         <hr />
 
-<!-- part 7 -->
+        <!-- part 7 -->
         <div class="mb-2">
           <div class="flex justify-between items-center">
             <span>Feature</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -552,27 +527,19 @@
           </div>
         </div>
         <hr />
-          
-        
-<!-- part 8 -->
+
+
+        <!-- part 8 -->
         <div class="mb-2">
           <div class="flex justify-between items-center">
             <span>Lining Material</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -603,19 +570,11 @@
             <span>Pattern Type</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -701,19 +660,11 @@
             <span>Style</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -774,19 +725,11 @@
             <span>Crowd</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -842,19 +785,11 @@
             <span>Outsole Material</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -879,25 +814,17 @@
         </div>
         <hr />
 
-         <!-- part 13 -->
+        <!-- part 13 -->
         <div class="mb-2">
           <div class="flex justify-between items-center">
             <span>Insole Material</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -927,25 +854,17 @@
         </div>
         <hr />
 
-          <!-- part 14 -->
+        <!-- part 14 -->
         <div class="mb-2">
           <div class="flex justify-between items-center">
             <span>Closure Type</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -1006,19 +925,11 @@
             <span>Pattern</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -1069,19 +980,11 @@
             <span>Standard Size Dual</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -1147,19 +1050,11 @@
             <span>Occasion</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -1205,19 +1100,11 @@
             <span>Fashion Element</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -1267,19 +1154,11 @@
             <span>Sandal Type</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -1329,25 +1208,17 @@
         </div>
         <hr />
 
-       <!-- part 20 -->
+        <!-- part 20 -->
         <div class="mb-2">
           <div class="flex justify-between items-center">
             <span>Flats Type</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -1392,25 +1263,17 @@
         </div>
         <hr />
 
-       <!-- part 21 -->
+        <!-- part 21 -->
         <div class="mb-2">
           <div class="flex justify-between items-center">
             <span>Price</span>
 
             <button type="button" onclick="downUp(this)" class="cursor-pointer">
-              <svg
-                id="down"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                class="transition-transform duration-300"
-              >
+              <svg id="down" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                class="transition-transform duration-300">
                 <path d="M0 0h24v24H0z" fill="none" />
-                <path
-                  fill="currentColor"
-                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06"
-                />
+                <path fill="currentColor"
+                  d="M18.78 15.78a.75.75 0 0 1-1.06 0L12 10.061L6.28 15.78a.749.749 0 1 1-1.06-1.06l6.25-6.25a.75.75 0 0 1 1.06 0l6.25 6.25a.75.75 0 0 1 0 1.06" />
               </svg>
             </button>
           </div>
@@ -1418,14 +1281,20 @@
           <div data-dropdown class="hidden mt-3 space-y-2">
             <!-- 1 -->
             <div class="flex gap-2 items-center">
-              <div class="border border-gray-100 w-28 ">
-                <span class="inline">SG$</span> <input type="text" placeholder="Min." class="focus:outline-none focus:ring-0 ">
+              <div class="border border-gray-300 w-20 flex">
+                <span class="text-center py-2.5 text-sm">SG$</span>
+                <input type="text" placeholder="Min."
+                  class="focus:outline-none focus:ring-0 bg-transparent w-full min-w-0 text-sm border-0">
               </div>
-              <span>-</span>
-              <div class="border border-gray-100">
-                SG$ <input type="text" placeholder="Max." class="focus:outline-none focus:ring-0">
+              <span> - </span>
+              <div class="border border-gray-300 flex w-20">
+                <span class="text-center py-2.5 text-sm">SG$</span>
+                <input type="text" placeholder="Max."
+                  class="focus:outline-none focus:ring-0 bg-transparent w-full min-w-0 text-sm border-0">
               </div>
-              <div class="bg-black text-white text-center">OK</div>
+              <div class="bg-black text-white text-center w-15 py-2">
+                <button class="bg-black w-full min-w-0">OK</button>
+              </div>
             </div>
             <!-- 2 -->
             <div>
@@ -1455,23 +1324,434 @@
           </div>
         </div>
         <hr />
+      </aside>
 
 
-        </aside>
-        <section class="min-w-0 rounded-lg bg-blue-50 p-4 lg:col-span-6">
-          2
-        </section>
+      <section class="min-w-0 rounded-lg bg-blue-50 p-4 lg:col-span-6">
+        <div class="flex items-center gap-3 justify-end">
+          <span class="font-light text-sm text-gray-500">Sort by:</span>
+
+          <div class="flex items-center">
+            <button type="button" class="border border-gray-300 px-4 py-2 text-sm text-gray-900">
+              Best Match
+            </button>
+
+            <button type="button"
+              class="border border-gray-300 -ml-px px-4 py-2 text-sm text-gray-600 hover:text-gray-900">
+              Orders
+            </button>
+
+            <button type="button"
+              class="border border-gray-300 -ml-px px-4 py-2 text-sm text-gray-600 hover:text-gray-900 inline-flex items-center gap-1">
+              <span>Price</span>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-4 h-4   shrink-0"
+                style="transform: rotate(90deg);">
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-miterlimit="10" stroke-width="1.5"
+                  d="m20.5 14.99l-5.01 5.02M3.5 14.99h17m-17-5.98l5.01-5.02M20.5 9.01h-17" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="w-full h-10 text-center py-1.5 mt-1.5"
+          style="background-image: url(&quot;./assets/searchProduct/bg-purple.png&quot;)">
+          <span class="text-white">Cyber Monday Ends : 09 : 28 : 01</span>
+        </div>
+
+
+        <!--    product bar-->
+        <!-- Products bar -->
+        <div id="productCard"></div>
+        <script src="./js/productCard.js"></script>
+
+        <!-- pagination bar-->
+
+        <div class="flex flex-wrap items-center gap-2 text-sm justify-center mt-5">
+          <!-- Previous Button -->
+          <button type="button" disabled
+            class="w-9 h-9 flex items-center justify-center border border-gray-200 text-gray-300 cursor-not-allowed">
+            &lsaquo;
+          </button>
+
+          <!-- Active Page -->
+          <button type="button"
+            class="w-9 h-9 flex items-center justify-center border border-black bg-black text-white font-medium">
+            1
+          </button>
+
+          <!-- Page Numbers -->
+          <button type="button"
+            class="w-9 h-9 flex items-center justify-center border border-gray-200 text-gray-700 hover:border-gray-400">
+            2
+          </button>
+          <button type="button"
+            class="w-9 h-9 flex items-center justify-center border border-gray-200 text-gray-700 hover:border-gray-400">
+            3
+          </button>
+          <button type="button"
+            class="w-9 h-9 flex items-center justify-center border border-gray-200 text-gray-700 hover:border-gray-400">
+            4
+          </button>
+          <button type="button"
+            class="w-9 h-9 flex items-center justify-center border border-gray-200 text-gray-700 hover:border-gray-400">
+            5
+          </button>
+
+          <!-- Ellipsis -->
+          <span class="w-9 h-9 flex items-center justify-center border border-gray-200 text-gray-500 select-none">
+            &hellip;
+          </span>
+
+          <!-- Last Page -->
+          <button type="button"
+            class="w-9 h-9 flex items-center justify-center border border-gray-200 text-gray-700 hover:border-gray-400">
+            60
+          </button>
+
+          <!-- Next Button -->
+          <button type="button"
+            class="w-9 h-9 flex items-center justify-center border border-gray-200 text-gray-600 hover:border-gray-400">
+            &rsaquo;
+          </button>
+
+          <!-- Go to Page -->
+          <div class="flex items-center gap-2 ml-2">
+            <span class="text-gray-700">Go to page</span>
+            <input type="text" aria-label="Go to page"
+              class="w-12 h-9 px-2 text-center border border-gray-200 focus:outline-none focus:border-black" />
+            <span class="text-gray-600">/60</span>
+            <button type="button"
+              class="h-9 px-4 bg-black hover:bg-gray-800 text-white font-medium transition-colors cursor-pointer">
+              confirm
+            </button>
+          </div>
+        </div>
+
+
+        <!-- carousel bar -->
+
+        <div class="col-span-2 min-w-0 mt-5">
+              <div
+                id="controls-carousel"
+                class="relative w-full"
+                data-carousel="static"
+              >
+                <!-- Carousel Wrapper -->
+                <div class="relative h-96 overflow-hidden">
+                  <!-- Slide 1 : Product 1 - 4 -->
+                  <div
+                    class="hidden duration-700 ease-in-out"
+                    data-carousel-item="active"
+                  >
+                    <div class="grid grid-cols-4 gap-3 h-full">
+                      <!-- Product 1 -->
+                      <div
+                        class="bg-white p-2 min-w-0 hover:scale-103 transition-all ease-in-out"
+                      >
+                        <img
+                          src="/img/knittedfabric.avif"
+                          class="w-full h-48 object-contain"
+                        />
+
+                        <h3 class="text-sm font-medium line-clamp-2">
+                          Product 1
+                        </h3>
+
+                        <p class="font-bold mt-2">12,521 K</p>
+                        <p class="text-red-500">-56%</p>
+                      </div>
+
+                      <!-- Product 2 -->
+                      <div
+                        class="bg-white p-2 min-w-0 hover:scale-103 transition-all ease-in-out"
+                      >
+                        <img
+                          src="/img/spring_summer.avif"
+                          class="w-full h-48 object-contain"
+                        />
+
+                        <h3 class="text-sm font-medium line-clamp-2">
+                          Product 2
+                        </h3>
+
+                        <p class="font-bold mt-2">24,376 K</p>
+                        <p class="text-red-500">-50%</p>
+                      </div>
+
+                      <!-- Product 3 -->
+                      <div
+                        class="bg-white p-2 min-w-0 hover:scale-103 transition-all ease-in-out"
+                      >
+                        <img
+                          src="/img/cctv.avif"
+                          class="w-full h-48 object-contain"
+                        />
+
+                        <h3 class="text-sm font-medium line-clamp-2">
+                          Product 3
+                        </h3>
+
+                        <p class="font-bold mt-2">9,764 K</p>
+                        <p class="text-red-500">-57%</p>
+                      </div>
+
+                      <!-- Product 4 -->
+                      <div
+                        class="bg-white p-2 min-w-0 hover:scale-103 transition-all ease-in-out"
+                      >
+                        <img
+                          src="/img/smart_glass.avif"
+                          class="w-full h-48 object-contain"
+                        />
+
+                        <h3 class="text-sm font-medium line-clamp-2">
+                          Product 4
+                        </h3>
+
+                        <p class="font-bold mt-2">13,118 K</p>
+                        <p class="text-red-500">-49%</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Slide 2 : Product 5 - 8 -->
+                  <div
+                    class="hidden duration-700 ease-in-out"
+                    data-carousel-item
+                  >
+                    <div class="grid grid-cols-4 gap-3 h-full">
+                      <!-- Product 5 -->
+                      <div
+                        class="bg-white p-2 min-w-0 hover:scale-103 transition-all ease-in-out"
+                      >
+                        <img
+                          src="/img/acaan.avif"
+                          class="w-full h-48 object-contain"
+                        />
+                        <h3 class="text-sm font-medium">Product 5</h3>
+                        <p class="font-bold mt-2">12,116 K</p>
+                        <p class="text-red-500">-21%</p>
+                      </div>
+
+                      <!-- Product 6 -->
+                      <div
+                        class="bg-white p-2 min-w-0 hover:scale-103 transition-all ease-in-out"
+                      >
+                        <img
+                          src="/img/socket.avif"
+                          class="w-full h-48 object-contain"
+                        />
+                        <h3 class="text-sm font-medium">Product 6</h3>
+                        <p class="font-bold mt-2">7,111 K</p>
+                        <p class="text-red-500">-44%</p>
+                      </div>
+
+                      <!-- Product 7 -->
+                      <div
+                        class="bg-white p-2 min-w-0 hover:scale-103 transition-all ease-in-out"
+                      >
+                        <img
+                          src="/img/unicon_shirt.avif"
+                          class="w-full h-48 object-contain"
+                        />
+                        <h3 class="text-sm font-medium">Product 7</h3>
+                        <p class="font-bold mt-2">81,999 K</p>
+                        <p class="text-red-500">-34%</p>
+                      </div>
+
+                      <!-- Product 8 -->
+                      <div
+                        class="bg-white p-2 min-w-0 hover:scale-103 transition-all ease-in-out"
+                      >
+                        <img
+                          src="/img/brace.avif"
+                          class="w-full h-48 object-contain"
+                        />
+                        <h3 class="text-sm font-medium">Product 8</h3>
+                        <p class="font-bold mt-2">129,875 K</p>
+                        <p class="text-red-500">-62%</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Slide 3 : Product 9 - 12 -->
+                  <div
+                    class="hidden duration-700 ease-in-out"
+                    data-carousel-item
+                  >
+                    <div class="grid grid-cols-4 gap-3 h-full">
+                      <!-- Product 9 -->
+                      <div
+                        class="bg-white p-2 min-w-0 hover:scale-103 transition-all ease-in-out"
+                      >
+                        <img
+                          src="/img/bange.avif"
+                          class="w-full h-48 object-contain"
+                        />
+                        <h3 class="text-sm font-medium">Product 9</h3>
+                        <p class="font-bold mt-2">11,963 K</p>
+                        <p class="text-red-500">-53%</p>
+                      </div>
+
+                      <!-- Product 10 -->
+                      <div
+                        class="bg-white p-2 min-w-0 hover:scale-103 transition-all ease-in-out"
+                      >
+                        <img
+                          src="/img/pajama.avif"
+                          class="w-full h-48 object-contain"
+                        />
+                        <h3 class="text-sm font-medium">Product 10</h3>
+                        <p class="font-bold mt-2">15,344 K</p>
+                        <p class="text-red-500">-54%</p>
+                      </div>
+
+                      <!-- Product 11 -->
+                      <div
+                        class="bg-white p-2 min-w-0 hover:scale-103 transition-all ease-in-out"
+                      >
+                        <img
+                          src="/img/corei9.avif"
+                          class="w-full h-48 object-contain"
+                        />
+                        <h3 class="text-sm font-medium">Product 11</h3>
+                        <p class="font-bold mt-2">11,514 K</p>
+                        <p class="text-red-500">-56%</p>
+                      </div>
+
+                      <!-- Product 12 -->
+                      <div
+                        class="bg-white p-2 min-w-0 hover:scale-103 transition-all ease-in-out"
+                      >
+                        <img
+                          src="/img/dogrobot.avif"
+                          class="w-full h-48 object-contain"
+                        />
+                        <h3 class="text-sm font-medium">Product 12</h3>
+                        <p class="font-bold mt-2">18,689 K</p>
+                        <p class="text-red-500">-2%</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Previous Button -->
+                <button
+                  type="button"
+                  class="absolute top-1/2 start-0 z-30 -translate-y-1/2 bg-black/50 p-3 text-white rounded-r-lg hover:bg-black"
+                  data-carousel-prev
+                >
+                  ❮
+                </button>
+
+                <!-- Next Button -->
+                <button
+                  type="button"
+                  class="absolute top-1/2 end-0 z-30 -translate-y-1/2 bg-black/50 p-3 text-white rounded-l-lg hover:bg-black"
+                  data-carousel-next
+                >
+                  ❯
+                </button>
+              </div>
+            </div>
+
+            <!-- related searches -->
+
+            <div>
+              <div>
+                <span>Related Searches</span>
+                <div class="grid grid-cols-3">
+                  <div>1</div>
+                  <div>2</div>
+                  <div>3</div>
+                </div>
+              </div>
+              <div>2</div>
+            </div>
+      
+      
+      
+      
+          </section>
+    </div>
+
+    <!-- help bar -->
+    <div class="mt-5 container mx-auto">
+      <div class="grid grid-cols-2 mt-10 gap-x-15">
+        <div class="">
+          <div class="mb-5">
+            <h4 class="font-bold mt-4">Help</h4>
+            <div class="mt-5 text-md font-light">
+              <span><a href="">Help Center</a></span>, <span><a href="">Disputes & Reports</a></span>, <span><a
+                  href="">Return&refund policy</a></span>, <span><a href="">Report IPR infringement</a></span>, <span><a
+                  href="">DSA/OSA Information</a></span>, <span><a href="">Information and contacts for
+                  Brazil</a></span>, <span><a href="">Integrity Compliance</a></span>, <span><a href="">Transparency
+                  Center</a></span>, <span><a href="">Submit report (non-registered users)</a></span>,
+              <span><a href=""></a>Return Policy</span>
+            </div>
+          </div>
+
+          <div class=" ">
+            <h4 class="font-bold mt-4">Browse by Category</h4>
+            <div class="mt-5 text-md font-light">
+              <span><a href="">All Popular</a></span>, <span><a href="">Product</a></span>, <span><a
+                  href="">Promotion</a></span>, <span><a href="">Low Price</a></span>, <span><a href="">Great
+                  Value</a></span>, <span><a href="">Reviews</a></span>, <span><a href="">Wiki</a></span>, <span><a
+                  href="">Blog</a></span>, <span><a href="">Video</a></span>,
+            </div>
+          </div>
+        </div>
+
+        <div class="">
+          <div class="mb-5">
+            <h4 class="font-bold mt-4">AliExpress Multi-Language Sites</h4>
+            <div class="mt-5 text-md font-light">
+              <span><a href="">Russian</a></span>, <span><a href="">Portuguese</a></span>, <span><a
+                  href="">Spanish</a></span>, <span><a href="">French</a></span>, <span><a href="">German</a></span>,
+              <span><a href="">Italian</a></span>, <span><a href="">Dutch</a></span>, <span><a
+                  href="">Turkish</a></span>,
+              <span><a href=""></a>Japanese</span>
+              <span><a href=""></a>Korean</span>
+              <span><a href=""></a>Thai</span>
+              <span><a href=""></a>Arabic</span>
+              <span><a href=""></a>Hebrew</span>
+              <span><a href=""></a>Polish</span>
+            </div>
+          </div>
+
+          <div class=" ">
+            <h4 class="font-bold mt-4">Alibaba Group</h4>
+            <div class="mt-5 text-md font-light">
+              <span><a href="">Alibaba Group Website</a></span>, <span><a href="">AliExpress</a></span>, <span><a
+                  href="">Alimama</a></span>, <span><a href="">Fliggy</a></span>, <span><a href="">Alibaba
+                  Cloud</a></span>, <span><a href="">Alibaba International</a></span>, <span><a
+                  href="">AliTelecom</a></span>, <span><a href="">DingTalk</a></span>, <span><a
+                  href="">Juhuasuan</a></span>, <span><a href="">Taobao Marketplace</a></span>, <span><a
+                  href="">Tmall</a></span>, <span><a href="">Taobao Global</a></span>, <span><a
+                  href="">AliOS</a></span>, <span><a href="">1688</a></span>,
+            </div>
+          </div>
+        </div>
       </div>
-    </main>
+    </div>
 
-    <script>
-      function downUp(button) {
-        const parent = button.parentElement.parentElement;
-        const content = parent.querySelector("[data-dropdown]");
 
-        content.classList.toggle("hidden");
-        button.querySelector("svg").classList.toggle("rotate-180");
-      }
-    </script>
-  </body>
+  </main>
+
+  <!--copyWrite bar-->
+  <div id="copyWrite"></div>
+  <script src="./js/copyWrite.js"></script>
+
+  <script>
+    function downUp(button) {
+      const parent = button.parentElement.parentElement;
+      const content = parent.querySelector("[data-dropdown]");
+
+      content.classList.toggle("hidden");
+      button.querySelector("svg").classList.toggle("rotate-180");
+    }
+  </script>
+</body>
+
 </html>
